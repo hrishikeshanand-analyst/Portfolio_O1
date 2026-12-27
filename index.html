@@ -178,5 +178,41 @@
 </div>
 
 <script src="js/main.js"></script>
+
+
+<script>
+(function(){
+  // typing title
+  var text = 'Hrishikesh Anand — Portfolio Website', n = 1;
+  function typeTitle(){
+    document.title = text.slice(0, n);
+    var full = n === text.length;
+    n = full ? 1 : n + 1;
+    setTimeout(typeTitle, full ? 3000 : 180);
+  }
+  typeTitle();
+
+  // blinking HA logo
+  var dot = true;
+  function drawLogo(){
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
+      '<rect width="64" height="64" rx="14" fill="#e50914"/>' +
+      '<text x="32" y="45" font-family="Times New Roman,serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#fff">HA</text>' +
+      (dot ? '<circle cx="52" cy="12" r="9" fill="#14ff47"/>' : '') +
+      '</svg>';
+    var old = document.querySelector('link[rel="icon"]');
+    var link = document.createElement('link');
+    link.rel = 'icon';
+    link.type = 'image/svg+xml';
+    link.href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+    if (old) old.remove();
+    document.head.appendChild(link);
+    dot = !dot;
+  }
+  drawLogo();
+  setInterval(drawLogo, 800);
+})();
+</script>
+
 </body>
 </html>
