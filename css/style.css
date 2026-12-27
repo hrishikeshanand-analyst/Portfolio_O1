@@ -365,7 +365,7 @@ body.ready .billboard-copy>.typing,.billboard-copy>.typing{opacity:1;transform:n
 .typing .caret{animation:blink .8s steps(1) infinite!important}
 
 /* ===== Welcome screen ===== */
-#welcome{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;padding:1.5rem;text-align:center;background:radial-gradient(ellipse at center,#220507,#000 70%);transition:opacity .6s,visibility 0s .6s}
+#welcome{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;padding:1.5rem;text-align:center;background:radial-gradient(ellipse at center,#220507,#000 70%);transition:opacity .4s,visibility 0s .4s}
 #welcome.done{opacity:0;visibility:hidden}
 .w-name{font-family:'Times New Roman',Times,serif;font-weight:700;font-size:clamp(2rem,7vw,5rem);line-height:1.15;color:#fff}
 .w-line{width:min(320px,60vw);height:3px;background:var(--red)}
@@ -393,11 +393,11 @@ body.ready .billboard-copy>.typing,.billboard-copy>.typing{opacity:1;transform:n
 #welcome .ch{position:relative;visibility:hidden}
 #welcome .ch.on{visibility:visible}
 #welcome .ch.cursor::after{content:"";position:absolute;right:-5px;top:12%;bottom:12%;width:3px;background:var(--red);animation:blink .8s steps(1) infinite}
-#welcome .ch.cursor::after{animation-duration:.8s!important}
+#welcome .ch.cursor::after{animation-duration:.2s!important}
 @media(prefers-reduced-motion:reduce){#welcome .ch.cursor::after{animation-iteration-count:infinite!important}}
 
 /* only the name types; the line and role fade in once it is finished */
-#welcome .w-line,#welcome .w-role{opacity:0;transition:opacity .7s}
+#welcome .w-line,#welcome .w-role{opacity:0;transition:opacity .1s}
 #welcome.typed .w-line,#welcome.typed .w-role{opacity:1}
 
 /* ===== Welcome: dark terminal background ===== */
