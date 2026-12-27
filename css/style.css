@@ -26,7 +26,7 @@ a{color:inherit;text-decoration:none}
 .series{font-size:.85rem;letter-spacing:.25em;color:var(--mute);margin-bottom:.6rem}
 .series b{color:var(--red);font-family:var(--display);font-size:1.6rem;letter-spacing:0;margin-right:.3rem;vertical-align:-2px}
 .billboard h1{font-family:var(--display);font-weight:400;font-size:clamp(3.2rem,8vw,6.5rem);line-height:.95;letter-spacing:.01em;margin-bottom:1rem}
-.lead{font-size:1.15rem;max-width:460px;text-shadow:0 2px 8px #000;margin-bottom:1.6rem}
+.lead{text-align: justify;font-size:1.15rem;max-width:460px;text-shadow:0 2px 8px #000;margin-bottom:1.6rem}
 .actions{display:flex;gap:.8rem;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.7rem;border-radius:4px;font-weight:700;font-size:1.05rem;border:0;cursor:pointer;font-family:var(--body);transition:transform .2s,background .2s}
 .btn svg{width:24px;height:24px;fill:currentColor}
@@ -183,7 +183,7 @@ body.ready #nav nav a:nth-child(6){animation-delay:.4s}
 .billboard h1.name{font-size:clamp(3.5rem,11vw,9rem);line-height:.9;margin-bottom:.4rem;text-shadow:0 4px 24px rgba(0,0,0,.7);overflow-wrap:anywhere}
 .billboard h1.name span{color:#b20710;line-height:2}
 .role{font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.25;color:khaki;border-left:5px solid var(--red);padding-left:.8rem;margin-bottom:1rem}
-.tagline{font-size:clamp(1.1rem,2vw,1.4rem);font-weight:500;margin-bottom:.4rem}
+.tagline{font-size:clamp(1.1rem,2vw,1.4rem);font-weight:500;margin-bottom:.4rem; color: #b20710;}
 .billboard-copy{max-width:720px}
 body.ready .billboard-copy>*:nth-child(5){animation-delay:.48s}
 
@@ -405,5 +405,5 @@ body.ready .billboard-copy>.typing,.billboard-copy>.typing{opacity:1;transform:n
 /* faint commands behind the text */
 #welcome::before{content:"$ python clean_data.py\A > loading dataset.csv\A > removing duplicates ... done\A > filling missing values ... done\A\A $ mysql -u analyst\A mysql> SELECT region, SUM(sales)\A     -> FROM orders GROUP BY region;\A\A $ python analyse.py --kpi\A > building dashboard ...\A $ _";white-space:pre;position:absolute;z-index:-1;top:4rem;left:1.5rem;right:0;bottom:0;overflow:hidden;text-align:left;font:clamp(.75rem,1.6vw,1rem)/1.9 Consolas,'Courier New',monospace;color:rgba(70,220,120,.22);pointer-events:none}
 /* window bar with three dots */
-#welcome::after{content:"hrishikesh@portfolio: ~";position:absolute;top:0;left:0;right:0;height:40px;line-height:40px;font-family:Consolas,'Courier New',monospace;font-size:.85rem;color:#8a948d;border-bottom:1px solid #1f2a23;background:radial-gradient(circle at 20px 50%,#ff5f56 6px,transparent 7px),radial-gradient(circle at 40px 50%,#ffbd2e 6px,transparent 7px),radial-gradient(circle at 60px 50%,#27c93f 6px,transparent 7px),#111713}
+#welcome::after{content:"© Hrishikesh Anand @portfolio_website: --";position:absolute;top:0;left:0;right:0;height:40px;line-height:40px;font-family:Consolas,'Courier New',monospace;font-size:.98rem;color:beige;border-bottom:1px solid #1f2a23;background:radial-gradient(circle at 20px 50%,#ff5f56 6px,transparent 7px),radial-gradient(circle at 40px 50%,#ffbd2e 6px,transparent 7px),radial-gradient(circle at 60px 50%,#27c93f 6px,transparent 7px),#111713}
 #welcome .w-role{font-family:Consolas,'Courier New',monospace}
