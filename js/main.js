@@ -35,9 +35,9 @@
     letters[n].classList.add('on','cursor');
     n++;
     if(n===letters.length){welcome.classList.add('typed');setTimeout(enter,2000);return;} // show the role, then open the site
-    setTimeout(typeWelcome,90);
+    setTimeout(typeWelcome,52);
   }
-  setTimeout(typeWelcome,400);
+  setTimeout(typeWelcome,200);
 
   // Phone menu
   var nav=document.getElementById('nav'), btn=nav.querySelector('.menu');
@@ -211,3 +211,7 @@
     if(entries[0].isIntersecting){box.classList.remove('wait');observer.disconnect();}
   },{threshold:.2}).observe(box);
 })();
+
+
+
+
