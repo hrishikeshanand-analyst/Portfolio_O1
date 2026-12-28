@@ -547,7 +547,7 @@ footer.ft{position:relative;overflow:hidden;padding:3.5rem var(--pad) 1.5rem;tex
 .qx ol::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(var(--red),#333);transform-origin:top;transition:transform 1.2s ease}
 .qx li{position:relative;padding:1.1rem 1.3rem;background:var(--bg2);border:1px solid #2a2a2a;border-radius:12px;transition:opacity .6s var(--d,0s),translate .6s var(--d,0s),border-color .25s,box-shadow .25s,background .25s}
 .qx li::before{content:"";position:absolute;left:-2rem;top:1.4rem;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red);transition:background .25s,box-shadow .25s,scale .25s}
-.qx time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--red);letter-spacing:.05em}
+.qx time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--red-d);letter-spacing:.05em}
 .qx h4{font-size:1.05rem}
 .qx li p{color:var(--mute);font-size:.9rem}
 
